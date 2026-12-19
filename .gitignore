@@ -1,0 +1,14 @@
+# Local, generated and secret files
+venv/
+.venv/
+env/
+.env
+*.sqlite3
+__pycache__/
+*.pyc
+logs/
+*.log
+nohup.out
+node_modules/
+.vscode/
+.DS_Store
